@@ -1,0 +1,14 @@
+{
+    "game_name": "暗夜城邦RPG",
+    "world_rules": {
+        "main_theme": "光明与黑暗的阵营对抗",
+        "story_style": "暗黑奇幻",
+        "core_conflict": "正派守卫与反派流亡者的斗争"
+    },
+    "characters": ["国王守卫", "流亡反派", "中立商人", "城邦居民"],
+    "camp_relations": {
+        "正派": "敌视反派",
+        "反派": "敌视正派",
+        "中立": "不参与任何冲突"
+    }
+}

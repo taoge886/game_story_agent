@@ -1,0 +1,6 @@
+{
+  "model_api_url": "https://api.lingyiwanwu.com/v1/chat/completions",
+  "api_key": "free",
+  "model_name": "yi-light",
+  "temperature": 0.85
+}
